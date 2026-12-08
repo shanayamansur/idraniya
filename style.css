@@ -1,0 +1,374 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8f3ed;
+    color: #49352c;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 45px;
+    letter-spacing: 6px;
+    padding-top: 35px;
+}
+
+body > p {
+    letter-spacing: 3px;
+    margin: 15px;
+}
+
+h2 {
+    margin: 30px 0;
+    font-size: 28px;
+}
+
+button {
+    background-color: #49352c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    margin: 15px;
+}
+
+.products {
+    padding: 40px 20px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.product-card {
+    background: #fffaf5;
+    width: 250px;
+    padding: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin-top: 15px;
+}
+
+.product-card p {
+    margin-top: 10px;
+}
+
+.cart {
+    background-color: #fffaf5;
+    margin: 40px auto;
+    padding: 30px;
+    max-width: 600px;
+    border: 1px solid #e5d5c8;
+}
+
+.cart h2 {
+    color: #49352c;
+}
+
+.cart ul {
+    list-style: none;
+    padding: 10px;
+}
+
+.cart li {
+    padding: 12px;
+    border-bottom: 1px solid #e5d5c8;
+}
+
+.cart h3 {
+    margin-top: 20px;
+}
+
+.contact {
+    background-color: #eee3d8;
+    padding: 45px 20px;
+    margin-top: 40px;
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+.contact a {
+    display: inline-block;
+    background-color: #49352c;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    margin: 12px;
+}
+.navbar {
+    background-color: #fffaf5;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #49352c;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #b58b70;
+}
+.about {
+    background-color: #f1e5da;
+    padding: 60px 25px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+.brand-banner {
+    background-color: #49352c;
+    color: #fffaf5;
+    padding: 75px 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.brand-banner h2 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin: 20px 0;
+}
+
+.brand-banner p {
+    letter-spacing: 3px;
+    line-height: 1.8;
+}
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px 10px;
+    }
+
+    .nav-links {
+        margin-top: 15px;
+    }
+
+    .nav-links a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .brand-banner h2 {
+        font-size: 27px;
+    }
+
+    .product-card {
+        width: 90%;
+    }
+
+    .cart {
+        width: 90%;
+    }
+}
+.footer {
+    background-color: #49352c;
+    color: #fffaf5;
+    padding: 35px 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer h2 {
+    letter-spacing: 5px;
+}
+
+.footer p {
+    margin: 12px;
+    font-size: 14px;
+}
+.categories {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.categories h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.category-list span {
+    background-color: #e9d9ca;
+    color: #49352c;
+    padding: 15px 25px;
+    border-radius: 3px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.new-arrivals {
+    background-color: #eee3d8;
+    padding: 45px 20px;
+    text-align: center;
+    margin: 30px 0;
+}
+
+.new-arrivals h2 {
+    letter-spacing: 4px;
+    font-size: 28px;
+}
+
+.new-arrivals p {
+    margin-top: 15px;
+    font-size: 16px;
+}
+.product-card {
+    background: #fffaf5;
+    width: 250px;
+    padding: 18px;
+    border: 1px solid #eaded3;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(73, 53, 44, 0.12);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin-top: 15px;
+    font-size: 19px;
+}
+
+.product-card p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+/* IDRANIYA - Blush Pink & Ivory Theme */
+
+body {
+    background-color: #FFFDF8;
+    color: #493536;
+}
+
+.navbar {
+    background-color: #FFFDF8;
+}
+
+.logo {
+    color: #C99A9D;
+}
+
+.nav-links a {
+    color: #493536;
+}
+
+button {
+    background-color: #C99A9D;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #493536;
+}
+
+.brand-banner {
+    background-color: #F8E8E9;
+    color: #493536;
+}
+
+.about,
+.contact,
+.cart {
+    background-color: #FFFDF8;
+}
+/* IDRANIYA Luxury Homepage Banner */
+
+.brand-banner {
+    background: linear-gradient(
+        135deg,
+        #F8E8E9,
+        #FFFDF8
+    );
+    text-align: center;
+    padding: 90px 20px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.brand-banner p:first-child {
+    color: #C99A9D;
+    letter-spacing: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.brand-banner h2 {
+    color: #493536;
+    font-size: 38px;
+    margin: 20px 0;
+    font-family: Georgia, serif;
+}
+
+.brand-banner p:last-child {
+    color: #70595A;
+    font-size: 16px;
+}
+.logo img {
+    width: 150px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
